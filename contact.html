@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact — studio®</title>
+<meta name="description" content="Start a project: tell us what you are building.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%23191919'/%3E%3Ctext x='50' y='72' font-size='64' font-family='Arial' font-weight='700' fill='%23dedfdd' text-anchor='middle'%3Es%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="subpage">
+<div class="veil" id="veil" aria-hidden="true"><span>studio<sup>®</sup></span></div>
+
+<header class="header" id="header">
+  <div class="header__inner container">
+    <a class="logo" href="index.html" aria-label="studio home">studio<sup>®</sup></a>
+    <nav class="header__nav" aria-label="Primary"><a class="navlink" href="work.html">Work</a><a class="navlink" href="services.html">Services</a><a class="navlink" href="about.html">About</a><a class="navlink is-active" href="contact.html">Contact</a></nav>
+    <div class="header__actions">
+      <a class="btn btn--dark magnetic" href="contact.html"><span>Start a project</span><span class="btn__arrow">↗</span></a>
+      <button class="menu-btn magnetic" id="menuOpen" aria-haspopup="dialog" aria-controls="menu">
+        <span>Menu</span><span class="burger" aria-hidden="true"><i></i><i></i></span>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Site menu" hidden>
+  <div class="menu__backdrop" id="menuBackdrop"></div>
+  <aside class="menu__panel">
+    <div class="menu__top"><span class="menu__label">Navigation</span>
+      <button class="menu__close" id="menuClose" aria-label="Close menu">
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 4l16 16M20 4L4 20" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+      </button></div>
+    <nav class="menu__nav"><a href="index.html"><span class="menu__idx">01</span>Home</a><a href="work.html"><span class="menu__idx">02</span>Work</a><a href="services.html"><span class="menu__idx">03</span>Services</a><a href="about.html"><span class="menu__idx">04</span>About</a><a href="contact.html" class="is-active"><span class="menu__idx">05</span>Contact</a></nav>
+    <div class="menu__foot">
+      <a href="mailto:hello@example.com">hello@example.com</a>
+      <div class="menu__socials"><a href="#" rel="noopener">Instagram ↗</a><a href="#" rel="noopener">Behance ↗</a><a href="#" rel="noopener">LinkedIn ↗</a></div>
+    </div>
+  </aside>
+</div>
+<main>
+
+<section class="page-hero container">
+  <p class="eyebrow" data-hero-fade>Start a project</p>
+  <h1 class="page-hero__title"><span data-split>Contact</span></h1>
+  <div class="page-hero__row">
+    <p class="page-hero__sub" data-hero-fade>Tell us what you are building. Two minutes in the brief builder below and we reply with next steps, timings and a honest fit check.</p>
+    <p class="page-hero__hint" data-hero-fade>Scroll ↓</p>
+  </div>
+  <figure class="page-hero__media" data-clip><img class="" src="https://images.unsplash.com/photo-1601049676869-702ea24cfd58?q=85&w=1600&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1601049676869-702ea24cfd58?q=85&w=640&auto=format&fit=crop 640w, https://images.unsplash.com/photo-1601049676869-702ea24cfd58?q=85&w=1024&auto=format&fit=crop 1024w, https://images.unsplash.com/photo-1601049676869-702ea24cfd58?q=85&w=1600&auto=format&fit=crop 1600w, https://images.unsplash.com/photo-1601049676869-702ea24cfd58?q=85&w=2560&auto=format&fit=crop 2560w, https://images.unsplash.com/photo-1601049676869-702ea24cfd58?q=85&w=3840&auto=format&fit=crop 3840w" sizes="100vw" alt="Skincare products with cotton and palm leaf" fetchpriority="high" decoding="async" data-parallax></figure>
+</section>
+<section class="brief" id="brief"><div class="brief__inner container">
+  <p class="eyebrow eyebrow--light">Start a project</p>
+  <h2 class="brief__title">We need</h2>
+  <div class="brief__stage">
+    <div class="brief__step is-active" data-step="pick">
+      <p class="brief__q">What are we building together?</p>
+      <div class="drum" id="drum" tabindex="0" role="listbox" aria-label="Choose a service">
+        <div class="drum__list" id="drumList"></div>
+        <div class="drum__fade drum__fade--top"></div><div class="drum__fade drum__fade--bottom"></div>
+      </div>
+      <p class="brief__hint">Scroll, drag or use arrow keys</p>
+      <button class="btn btn--light btn--xl magnetic" id="briefNext" type="button"><span>Continue</span><span class="btn__arrow">→</span></button>
+    </div>
+    <form class="brief__step" data-step="form" id="briefForm" novalidate>
+      <p class="brief__q">Tell us about <strong id="briefChoiceEcho">your project</strong></p>
+      <div class="brief__fields">
+        <label class="field"><span>Your name</span><input name="name" type="text" autocomplete="name" placeholder="Alex Rahman"></label>
+        <label class="field"><span>Email</span><input name="email" type="email" autocomplete="email" placeholder="alex@brand.com"></label>
+        <label class="field field--wide"><span>About the project</span><textarea name="about" rows="3" placeholder="What are you selling, and what should the new site achieve?"></textarea></label>
+      </div>
+      <p class="brief__error" id="briefError" role="alert" hidden></p>
+      <div class="brief__actions">
+        <button class="btn btn--ghost-light magnetic" id="briefBack" type="button"><span>← Back</span></button>
+        <button class="btn btn--light btn--xl magnetic" type="submit"><span>Send brief</span><span class="btn__arrow">↗</span></button>
+      </div>
+    </form>
+    <div class="brief__step" data-step="done">
+      <p class="brief__done-mark" aria-hidden="true">✓</p>
+      <p class="brief__q">Brief received.</p>
+      <p class="brief__hint">This is a demo form — nothing was sent. Wire it to your inbox or CRM when you launch.</p>
+      <button class="btn btn--light magnetic" id="briefRestart" type="button"><span>Start again</span></button>
+    </div>
+  </div>
+  <ol class="brief__progress" aria-hidden="true"><li class="is-on"></li><li></li><li></li></ol>
+</div></section>
+<section class="container faq-wrap">
+  <p class="eyebrow" data-reveal>Before you ask</p><h2 class="section-title" data-reveal>Questions</h2>
+  <div class="faq-list"><details class="faq" data-reveal><summary>How long does a typical store take?<span aria-hidden="true">+</span></summary><p>Most launches land in 6–10 weeks depending on catalogue size and how ready your content is. We agree the date before we start — and keep it.</p></details><details class="faq" data-reveal><summary>Do you work with early-stage brands?<span aria-hidden="true">+</span></summary><p>Yes — about half our work is first launches. If the budget is tight we scope a sharp MVP store you can grow, not a watered-down everything.</p></details><details class="faq" data-reveal><summary>What do you need from us to start?<span aria-hidden="true">+</span></summary><p>A 30-minute call, access to your analytics if you have them, and honesty about what is not working. We handle the rest.</p></details><details class="faq" data-reveal><summary>Can you redesign without hurting SEO?<span aria-hidden="true">+</span></summary><p>Redirect maps, preserved URLs where they matter, and performance budgets from day one. Rankings are an asset — we treat them that way.</p></details></div>
+  <p class="faq-mail" data-reveal>Prefer email? <a href="mailto:hello@example.com">hello@example.com</a></p>
+</section>
+
+</main>
+
+<footer class="contact" id="contact">
+  <div class="container">
+    <div class="contact__top">
+      <div><p class="eyebrow eyebrow--light">Stay in the loop</p>
+      <h2 class="contact__title">Notes on design<br>that sells.</h2></div>
+      <form class="footer__form" id="newsletterForm" novalidate>
+        <label class="field field--dark"><span>Email address</span>
+          <span class="field__row"><input name="email" type="email" autocomplete="email" placeholder="you@brand.com">
+          <button class="btn btn--light magnetic" type="submit"><span>Subscribe</span><span class="btn__arrow">↗</span></button></span></label>
+        <p class="footer__msg" id="newsletterMsg" role="status" hidden></p>
+      </form>
+    </div>
+    <div class="contact__mid">
+      <nav class="contact__links" aria-label="Footer"><a href="index.html">Home</a><a href="work.html">Work</a><a href="services.html">Services</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
+      <div class="contact__socials">
+        <a href="#" rel="noopener">Instagram ↗</a><a href="#" rel="noopener">Behance ↗</a>
+        <a href="#" rel="noopener">LinkedIn ↗</a><a href="mailto:hello@example.com">hello@example.com</a>
+      </div>
+      <svg class="contact__x" id="spinMark" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2v96M2 50h96M16 16l68 68M84 16L16 84" stroke="currentColor" stroke-width="7"/></svg>
+    </div>
+    <p class="contact__word" aria-hidden="true">studio<sup>®</sup></p>
+    <div class="contact__legal"><span>© 2026 studio® — placeholder brand, replace with yours.</span><span>Reference recreation for design study.</span></div>
+  </div>
+</footer>
+<script src="assets/vendor/gsap.min.js"></script>
+<script src="assets/vendor/ScrollTrigger.min.js"></script>
+<script src="assets/vendor/Draggable.min.js"></script>
+<script src="assets/vendor/InertiaPlugin.min.js"></script>
+<script src="assets/vendor/lenis.min.js"></script>
+<script src="assets/main.js"></script>
+</body>
+</html>
